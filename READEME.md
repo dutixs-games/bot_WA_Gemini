@@ -1,0 +1,1 @@
+Esse código serve para você ter um bot assistente no seu Whatsapp utilizando a API do Gemini.
